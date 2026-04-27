@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://zopdems.github.io/</loc>
+    <lastmod>2026-04-27T18:57:03+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zopdems.github.io/post/shi-yong-githubdui-obsidiande-bi-ji-jin-xing-yun-tong-bu/</loc>
+    <lastmod>2026-04-27T18:49:02+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zopdems.github.io/post/</loc>
+    <lastmod>2026-04-27T18:57:03+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zopdems.github.io/tags/</loc>
+    <lastmod>2026-04-27T18:57:03+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://zopdems.github.io/archives/</loc>
+    <lastmod>2026-04-27T18:57:03+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://zopdems.github.io/links/</loc>
+    <lastmod>2026-04-27T18:57:03+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
